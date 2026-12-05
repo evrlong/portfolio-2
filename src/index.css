@@ -22,7 +22,7 @@
     @apply scroll-smooth;
   }
   body {
-    @apply min-h-screen bg-night-950 bg-linear-to-b from-night-950 via-night-800 to-night-900 bg-fixed font-sans text-white antialiased;
+    @apply min-h-screen bg-night-950 bg-[radial-gradient(circle_at_bottom_left,var(--color-night-950),var(--color-night-800),var(--color-night-900))] bg-fixed font-sans text-white antialiased;
   }
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-lime-400;
