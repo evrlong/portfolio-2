@@ -27,10 +27,9 @@ export function HomePage() {
           <br />
           <span className="bg-linear-to-r from-leaf-500 to-lime-400 bg-clip-text text-transparent">I build for the web.</span>
         </h1>
-        {/* TODO: write 2–3 sentences about yourself in your own words */}
         <p className="mt-6 max-w-2xl text-lg text-white/80">
-          I&apos;m a front-end development student at Noroff who enjoys turning designs into fast, accessible and responsive
-          websites. Below are three projects from my second year, built with Tailwind CSS, React and Next.js.
+          I&apos;m a front-end development student at Noroff. The three projects below are from my second year, where I
+          worked with React, Next.js and Tailwind CSS to build responsive websites and web apps.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
