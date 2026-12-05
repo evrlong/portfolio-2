@@ -1,8 +1,19 @@
+import type { IconType } from "react-icons";
+import { SiGithub, SiHtml5, SiJavascript, SiNextdotjs, SiReact, SiTailwindcss, SiTypescript } from "react-icons/si";
 import { ProjectCard } from "../components/ProjectCard";
 import { projects } from "../data/projects";
 import { useDocumentTitle } from "../useDocumentTitle";
 
-const skills = ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "HTML", "Git & GitHub", "REST APIs"];
+const skills: { name: string; icon?: IconType }[] = [
+  { name: "React", icon: SiReact },
+  { name: "Next.js", icon: SiNextdotjs },
+  { name: "TypeScript", icon: SiTypescript },
+  { name: "JavaScript", icon: SiJavascript },
+  { name: "Tailwind CSS", icon: SiTailwindcss },
+  { name: "HTML", icon: SiHtml5 },
+  { name: "Git & GitHub", icon: SiGithub },
+  { name: "REST APIs" },
+];
 
 export function HomePage() {
   useDocumentTitle("Erik | Front-end Developer");
@@ -53,12 +64,16 @@ export function HomePage() {
       <section className="border-t border-white/10 bg-night-950/40" aria-labelledby="skills-heading">
         <div className="mx-auto max-w-6xl px-4 py-16">
           <h2 id="skills-heading" className="mb-6 font-display text-2xl font-extrabold">
-            Tools I use
+            Tools
           </h2>
           <ul className="flex flex-wrap gap-3">
-            {skills.map((s) => (
-              <li key={s} className="rounded-full border border-leaf-500/40 bg-night-900 px-4 py-2 text-sm">
-                {s}
+            {skills.map(({ name, icon: Icon }) => (
+              <li
+                key={name}
+                className="flex items-center gap-2 rounded-full border border-leaf-500/40 bg-night-900 px-4 py-2 text-sm"
+              >
+                {Icon && <Icon className="size-4" aria-hidden="true" />}
+                {name}
               </li>
             ))}
           </ul>
