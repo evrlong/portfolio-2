@@ -1,7 +1,7 @@
 import { Link, useParams } from "react-router";
 import { ExternalLink } from "../components/ExternalLink";
 import { ShareButton } from "../components/ShareButton";
-import { getProject, projects } from "../data/projects";
+import { getProject } from "../data/projects";
 import { useDocumentTitle } from "../useDocumentTitle";
 import { NotFoundPage } from "./NotFoundPage";
 
@@ -11,9 +11,6 @@ export function ProjectPage() {
   useDocumentTitle(project ? `${project.title} | Erik` : "Not found | Erik");
 
   if (!project) return <NotFoundPage />;
-
-  const index = projects.indexOf(project);
-  const next = projects[(index + 1) % projects.length];
 
   return (
     <article className="mx-auto max-w-4xl px-4 py-12 sm:py-16">
@@ -83,16 +80,6 @@ export function ProjectPage() {
           </section>
         ))}
       </div>
-
-      <nav className="mt-16 border-t border-white/10 pt-8" aria-label="Next project">
-        <p className="text-sm text-white/60">Next project</p>
-        <Link
-          to={`/projects/${next.slug}`}
-          className="mt-1 inline-block font-display text-2xl font-extrabold hover:text-lime-400"
-        >
-          {next.title} →
-        </Link>
-      </nav>
     </article>
   );
 }
