@@ -1,36 +1,26 @@
-// All project content lives here. Anything marked TODO is a placeholder Erik must fill in.
-
 export type Section = {
   heading: string;
   paragraphs: string[];
   list?: string[];
 };
 
-export type Improvement = {
-  title: string;
-  description: string;
-  /** Link to the commit (or PR) on GitHub. Empty string = not done yet. */
-  commitUrl: string;
-};
-
 export type Project = {
   slug: string;
   course: string;
   title: string;
-  /** 120–130 characters, shown on the home page card. */
+
   teaser: string;
-  /** Short description shown under the title on the article page. */
+
   description: string;
   image: string;
   imageAlt: string;
   caption: string;
-  /** Empty string = placeholder, shows a warning on the page. */
+
   liveUrl: string;
   repoUrl: string;
   readmeUrl: string;
   tech: string[];
   sections: Section[];
-  improvements: Improvement[];
 };
 
 export const projects: Project[] = [
@@ -43,12 +33,22 @@ export const projects: Project[] = [
     description:
       "An e-commerce store built with Next.js, TanStack Query and Zustand for the JavaScript Frameworks course assignment.",
     image: "/images/frameshop.webp",
-    imageAlt: "Frameshop product listing page with product cards and a search field",
-    caption: "The Frameshop product listing, with search and tag filtering at the top.",
+    imageAlt:
+      "Frameshop product listing page with product cards and a search field",
+    caption:
+      "The Frameshop product listing, with search and tag filtering at the top.",
     liveUrl: "https://norshop.vercel.app/",
     repoUrl: "https://github.com/NoroffFEU/jsfw-2025-v1-erik-js-frameworks-ca",
-    readmeUrl: "https://github.com/NoroffFEU/jsfw-2025-v1-erik-js-frameworks-ca#readme",
-    tech: ["Next.js", "React 19", "TypeScript", "TanStack Query", "Zustand", "Tailwind CSS 4"],
+    readmeUrl:
+      "https://github.com/NoroffFEU/jsfw-2025-v1-erik-js-frameworks-ca#readme",
+    tech: [
+      "Next.js",
+      "React 19",
+      "TypeScript",
+      "TanStack Query",
+      "Zustand",
+      "Tailwind CSS 4",
+    ],
     sections: [
       {
         heading: "The brief",
@@ -87,14 +87,6 @@ export const projects: Project[] = [
         ],
       },
     ],
-    improvements: [
-      {
-        title: "TODO: improvement title",
-        description:
-          "TODO: Describe the improvement you made for Portfolio 2 (for example accessibility fixes, loading skeletons, better error messages or tests) and why.",
-        commitUrl: "",
-      },
-    ],
   },
   {
     slug: "auction-house",
@@ -105,12 +97,22 @@ export const projects: Project[] = [
     description:
       "A multi-page auction site built on the Noroff Auction API, where registered users list items and place bids with credits.",
     image: "/images/auction-house.webp",
-    imageAlt: "Auction House listings page with item cards showing current bids and end dates",
-    caption: "Active listings on Auction House, each showing the highest bid and when the auction ends.",
+    imageAlt:
+      "Auction House listings page with item cards showing current bids and end dates",
+    caption:
+      "Active listings on Auction House, each showing the highest bid and when the auction ends.",
     liveUrl: "https://auctionhouze.netlify.app/",
     repoUrl: "https://github.com/evrlong/semester-project-2",
     readmeUrl: "https://github.com/evrlong/semester-project-2#readme",
-    tech: ["HTML", "JavaScript (ES modules)", "Tailwind CSS 4", "Noroff Auction API", "ESLint", "Prettier", "Husky"],
+    tech: [
+      "HTML",
+      "JavaScript (ES modules)",
+      "Tailwind CSS 4",
+      "Noroff Auction API",
+      "ESLint",
+      "Prettier",
+      "Husky",
+    ],
     sections: [
       {
         heading: "The brief",
@@ -148,14 +150,6 @@ export const projects: Project[] = [
         ],
       },
     ],
-    improvements: [
-      {
-        title: "TODO: improvement title",
-        description:
-          "TODO: Describe the improvement you made for Portfolio 2 (for example a live deploy, better README, mobile layout fixes or accessibility) and why.",
-        commitUrl: "",
-      },
-    ],
   },
   {
     slug: "some-social",
@@ -167,11 +161,18 @@ export const projects: Project[] = [
       "A responsive social media front end for the Noroff Social API, built to learn Tailwind CSS in the CSS Frameworks course.",
     image: "/images/some-social.webp",
     imageAlt: "SOME Social feed page with post cards, avatars and a search bar",
-    caption: "The SOME Social feed, with posts from other users and a search bar at the top.",
+    caption:
+      "The SOME Social feed, with posts from other users and a search bar at the top.",
     liveUrl: "https://evrlong-cssframe.netlify.app/",
     repoUrl: "https://github.com/evrlong/Year2-CSS",
     readmeUrl: "https://github.com/evrlong/Year2-CSS#readme",
-    tech: ["HTML", "JavaScript (ES modules)", "Tailwind CSS 3", "Noroff Social API", "Prettier"],
+    tech: [
+      "HTML",
+      "JavaScript (ES modules)",
+      "Tailwind CSS 3",
+      "Noroff Social API",
+      "Prettier",
+    ],
     sections: [
       {
         heading: "The brief",
@@ -207,14 +208,6 @@ export const projects: Project[] = [
           "Tailwind changed how I think about styling. Building small components with utility classes was faster than writing custom CSS, and the design stayed consistent because everything comes from the same spacing and color scale.",
           "It was also my first project where I split JavaScript into many small modules, which made the next projects much easier to structure.",
         ],
-      },
-    ],
-    improvements: [
-      {
-        title: "TODO: improvement title",
-        description:
-          "TODO: Describe the improvement you made for Portfolio 2 (for example a proper README, removing node_modules from the repo, alt texts or a live deploy) and why.",
-        commitUrl: "",
       },
     ],
   },

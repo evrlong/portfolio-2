@@ -82,30 +82,6 @@ export function ProjectPage() {
             )}
           </section>
         ))}
-
-        <section>
-          <h2 className="mb-4 font-display text-2xl font-extrabold">Improvements for Portfolio 2</h2>
-          <ul className="space-y-4">
-            {project.improvements.map((imp) => (
-              <li key={imp.title} className="rounded-xl border border-white/10 bg-night-900/70 p-5">
-                <h3 className="font-medium text-lime-400">{imp.title}</h3>
-                <p className="mt-2 text-white/80">{imp.description}</p>
-                {imp.commitUrl ? (
-                  <a
-                    href={imp.commitUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-3 inline-block text-sm text-cyan-glow hover:underline"
-                  >
-                    See the commit ↗<span className="sr-only">(opens in a new tab)</span>
-                  </a>
-                ) : (
-                  <p className="mt-3 text-sm text-amber-300">TODO: add commit link</p>
-                )}
-              </li>
-            ))}
-          </ul>
-        </section>
       </div>
 
       <nav className="mt-16 border-t border-white/10 pt-8" aria-label="Next project">
