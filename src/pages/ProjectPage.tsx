@@ -43,7 +43,7 @@ export function ProjectPage() {
           alt={project.imageAlt}
           width={1600}
           height={1000}
-          className="w-full rounded-2xl border border-white/10 shadow-2xl"
+          className="w-full border border-white/10 shadow-2xl"
         />
         <figcaption className="mt-3 text-center text-sm text-white/60">{project.caption}</figcaption>
       </figure>
@@ -54,7 +54,7 @@ export function ProjectPage() {
         </h2>
         <ul className="flex flex-wrap gap-2">
           {project.tech.map((t) => (
-            <li key={t} className="rounded-full bg-forest-700/40 px-3 py-1 text-sm text-white/90">
+            <li key={t} className="bg-forest-700/40 px-3 py-1 text-sm text-white/90">
               {t}
             </li>
           ))}
@@ -74,7 +74,7 @@ export function ProjectPage() {
               <ul className="mt-4 space-y-2">
                 {section.list.map((item) => (
                   <li key={item} className="flex gap-3 text-white/85">
-                    <span className="mt-2 size-2 shrink-0 rounded-full bg-leaf-500" aria-hidden="true" />
+                    <span className="mt-2 size-2 shrink-0 bg-leaf-500" aria-hidden="true" />
                     {item}
                   </li>
                 ))}

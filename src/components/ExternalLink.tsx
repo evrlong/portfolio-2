@@ -5,7 +5,7 @@ type Props = { href: string; children: ReactNode; variant?: "primary" | "seconda
 export function ExternalLink({ href, children, variant = "primary" }: Props) {
   if (!href) {
     return (
-      <span className="inline-flex items-center rounded-full border-2 border-dashed border-amber-400 px-5 py-2.5 text-sm font-medium text-amber-300">
+      <span className="inline-flex items-center border-2 border-dashed border-amber-400 px-5 py-2.5 text-sm font-medium text-amber-300">
         TODO: add link ({children})
       </span>
     );
@@ -19,7 +19,7 @@ export function ExternalLink({ href, children, variant = "primary" }: Props) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition ${styles}`}
+      className={`inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium transition ${styles}`}
     >
       {children}
       <span aria-hidden="true">↗</span>

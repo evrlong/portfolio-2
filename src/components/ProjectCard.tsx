@@ -3,7 +3,7 @@ import type { Project } from "../data/projects";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-night-900/70 shadow-lg transition hover:-translate-y-1 hover:border-leaf-500/60 hover:shadow-leaf-500/10">
+    <article className="group relative flex flex-col overflow-hidden border border-white/10 bg-night-900/70 shadow-lg transition hover:-translate-y-1 hover:border-leaf-500/60 hover:shadow-leaf-500/10">
       <img
         src={project.image}
         alt={project.imageAlt}

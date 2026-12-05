@@ -34,7 +34,7 @@ export function HomePage() {
         <div className="mt-8 flex flex-wrap gap-3">
           <a
             href="#projects"
-            className="rounded-full bg-forest-600 px-6 py-3 font-medium transition hover:bg-leaf-500"
+            className="bg-forest-600 px-6 py-3 font-medium transition hover:bg-leaf-500"
           >
             See my projects
           </a>
@@ -42,7 +42,7 @@ export function HomePage() {
             href="https://github.com/evrlong"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full border border-white/30 px-6 py-3 font-medium transition hover:border-lime-400 hover:text-lime-400"
+            className="border border-white/30 px-6 py-3 font-medium transition hover:border-lime-400 hover:text-lime-400"
           >
             GitHub ↗<span className="sr-only">(opens in a new tab)</span>
           </a>
@@ -69,7 +69,7 @@ export function HomePage() {
             {skills.map(({ name, icon: Icon }) => (
               <li
                 key={name}
-                className="flex items-center gap-2 rounded-full border border-leaf-500/40 bg-night-900 px-4 py-2 text-sm"
+                className="flex items-center gap-2 border border-leaf-500/40 bg-night-900 px-4 py-2 text-sm"
               >
                 {Icon && <Icon className="size-4" aria-hidden="true" />}
                 {name}
