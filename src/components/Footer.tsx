@@ -10,8 +10,7 @@ export function Footer() {
             </a>
           </li>
           <li>
-            {/* TODO: replace with your real email */}
-            <a href="mailto:TODO@example.com" className="hover:text-cyan-glow">
+            <a href="mailto:erilok51657@stud.noroff.no" className="hover:text-cyan-glow">
               Email
             </a>
           </li>
