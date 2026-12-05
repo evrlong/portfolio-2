@@ -2,7 +2,7 @@
 
 My front-end portfolio for Noroff Portfolio 2. A multipage site with a home page that teases three projects and one article page per project.
 
-**Live site:** TODO
+**Live site:** TODO (add after deploy)
 
 ## Built with
 

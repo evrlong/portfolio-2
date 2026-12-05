@@ -45,7 +45,7 @@ export const projects: Project[] = [
     image: "/images/frameshop.webp",
     imageAlt: "Frameshop product listing page with product cards and a search field",
     caption: "The Frameshop product listing, with search and tag filtering at the top.",
-    liveUrl: "", // TODO: live URL
+    liveUrl: "https://norshop.vercel.app/",
     repoUrl: "https://github.com/NoroffFEU/jsfw-2025-v1-erik-js-frameworks-ca",
     readmeUrl: "https://github.com/NoroffFEU/jsfw-2025-v1-erik-js-frameworks-ca#readme",
     tech: ["Next.js", "React 19", "TypeScript", "TanStack Query", "Zustand", "Tailwind CSS 4"],
@@ -107,7 +107,7 @@ export const projects: Project[] = [
     image: "/images/auction-house.webp",
     imageAlt: "Auction House listings page with item cards showing current bids and end dates",
     caption: "Active listings on Auction House, each showing the highest bid and when the auction ends.",
-    liveUrl: "", // TODO: live URL
+    liveUrl: "https://auctionhouze.netlify.app/",
     repoUrl: "https://github.com/evrlong/semester-project-2",
     readmeUrl: "https://github.com/evrlong/semester-project-2#readme",
     tech: ["HTML", "JavaScript (ES modules)", "Tailwind CSS 4", "Noroff Auction API", "ESLint", "Prettier", "Husky"],
@@ -168,7 +168,7 @@ export const projects: Project[] = [
     image: "/images/some-social.webp",
     imageAlt: "SOME Social feed page with post cards, avatars and a search bar",
     caption: "The SOME Social feed, with posts from other users and a search bar at the top.",
-    liveUrl: "", // TODO: live URL
+    liveUrl: "https://evrlong-cssframe.netlify.app/",
     repoUrl: "https://github.com/evrlong/Year2-CSS",
     readmeUrl: "https://github.com/evrlong/Year2-CSS#readme",
     tech: ["HTML", "JavaScript (ES modules)", "Tailwind CSS 3", "Noroff Social API", "Prettier"],
