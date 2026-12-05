@@ -6,9 +6,9 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   const linkClass = ({ isActive }: { isActive: boolean }) =>
-    `relative block rounded-md px-3 py-2 text-sm font-medium transition-all duration-300 hover:text-lime-400 ${
+    `relative block rounded-md px-3 py-2 text-sm font-medium transition-all duration-[350ms] ease-[ease] hover:text-lime-400 ${
       isActive ? "text-leaf-500" : "text-white/80"
-    } before:absolute before:top-0 before:right-0 before:size-3.5 before:border-t-3 before:border-r-3 before:border-leaf-500 before:content-[''] before:-translate-x-full before:translate-y-1/2 before:opacity-0 hover:before:translate-x-0 hover:before:translate-y-0 hover:before:opacity-100 after:absolute after:bottom-0 after:left-0 after:size-3.5 after:border-b-3 after:border-l-3 after:border-leaf-500 after:content-[''] after:translate-x-full after:-translate-y-1/2 after:opacity-0 hover:after:translate-x-0 hover:after:translate-y-0 hover:after:opacity-100`;
+    } before:absolute before:top-0 before:right-0 before:size-3.5 before:border-t-3 before:border-r-3 before:border-leaf-500 before:content-[''] before:transition-all before:duration-[350ms] before:ease-[ease] before:-translate-x-full before:translate-y-1/2 before:opacity-0 hover:before:translate-x-0 hover:before:translate-y-0 hover:before:opacity-100 after:absolute after:bottom-0 after:left-0 after:size-3.5 after:border-b-3 after:border-l-3 after:border-leaf-500 after:content-[''] after:transition-all after:duration-[350ms] after:ease-[ease] after:translate-x-full after:-translate-y-1/2 after:opacity-0 hover:after:translate-x-0 hover:after:translate-y-0 hover:after:opacity-100`;
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-night-950/80 backdrop-blur">
