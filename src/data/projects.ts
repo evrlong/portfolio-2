@@ -80,10 +80,12 @@ export const projects: Project[] = [
         ],
       },
       {
-        heading: "What I learned",
-        paragraphs: [
-          "This was the project where React finally clicked for me. Thinking in components and state, instead of selecting and changing DOM elements, made the code shorter and easier to reason about.",
-          "I also learned to separate server state (products from the API) from client state (the cart). Using the right tool for each kept the code simple.",
+        heading: "What I've learned",
+        paragraphs: [],
+        list: [
+          "Thinking in components and state instead of changing the DOM by hand",
+          "Keeping server data (TanStack Query) separate from client state like the cart (Zustand)",
+          "Routing and layouts with the Next.js App Router, and typing everything with TypeScript",
         ],
       },
     ],
@@ -143,10 +145,12 @@ export const projects: Project[] = [
         ],
       },
       {
-        heading: "What I learned",
-        paragraphs: [
-          "This was the biggest project I had built on my own at that point. Planning the work in a Kanban board and building a style guide first saved me a lot of time later, because I did not have to make design decisions while coding.",
-          "Setting up linting and formatting with Git hooks was new to me, and it is something I now use in every project.",
+        heading: "What I've learned",
+        paragraphs: [],
+        list: [
+          "Planning in a Kanban board and making a style guide before writing code",
+          "Handling login with access tokens and protecting actions that need a user",
+          "Keeping code consistent with ESLint, Prettier and Husky Git hooks",
         ],
       },
     ],
@@ -203,10 +207,12 @@ export const projects: Project[] = [
         ],
       },
       {
-        heading: "What I learned",
-        paragraphs: [
-          "Tailwind changed how I think about styling. Building small components with utility classes was faster than writing custom CSS, and the design stayed consistent because everything comes from the same spacing and color scale.",
-          "It was also my first project where I split JavaScript into many small modules, which made the next projects much easier to structure.",
+        heading: "What I've learned",
+        paragraphs: [],
+        list: [
+          "Styling fast and consistently with Tailwind's utility classes",
+          "Building mobile-first layouts that scale up to desktop",
+          "Splitting JavaScript into small modules, and debouncing search input",
         ],
       },
     ],

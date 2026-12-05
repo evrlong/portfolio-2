@@ -62,11 +62,11 @@ export function ProjectPage() {
         {project.sections.map((section) => (
           <section key={section.heading}>
             <h2 className="mb-4 font-display text-2xl font-extrabold">{section.heading}</h2>
-            <div className="space-y-4 leading-relaxed text-white/85">
+            {section.paragraphs.length > 0 && (<div className="space-y-4 leading-relaxed text-white/85">
               {section.paragraphs.map((p) => (
                 <p key={p}>{p}</p>
               ))}
-            </div>
+            </div>)}
             {section.list && (
               <ul className="mt-4 space-y-2">
                 {section.list.map((item) => (
