@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Design tokens carried over from Portfolio 1 (see style guide) */
+@theme {
+  --font-display: "Orbitron", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+
+  --color-night-950: #050216;
+  --color-night-900: #141228;
+  --color-night-800: #1b173d;
+  --color-night-700: #2a2558;
+
+  --color-forest-700: #2e640f;
+  --color-forest-600: #3e8914;
+  --color-leaf-500: #3da35d;
+  --color-lime-400: #b4f500;
+  --color-cyan-glow: #00fff2;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply min-h-screen bg-night-950 bg-linear-to-b from-night-950 via-night-800 to-night-900 bg-fixed font-sans text-white antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-lime-400;
+  }
+}
