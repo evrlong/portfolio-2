@@ -29,14 +29,14 @@ export function HomePage() {
   return (
     <>
       <section className="mx-auto max-w-6xl px-4 pt-20 pb-16 sm:pt-28">
-        <p className="mb-4 text-sm font-medium tracking-widest text-leaf-500 uppercase">
-          Front-end developer
+        <p className="mb-4 text-lg font-medium tracking-widest text-leaf-500 ">
+          Hello!
         </p>
-        <h1 className="font-display text-4xl leading-tight font-extrabold sm:text-6xl">
-          Hi, I&apos;m Erik<span className="text-leaf-500">.</span>
+        <h1 className="font-display text-4xl leading-tight font-extrabold sm:text-5xl">
+          I&apos;m Erik<span className="text-leaf-500">.</span>
           <br />
-          <span className="bg-linear-to-r from-leaf-500 to-lime-400 bg-clip-text text-transparent">
-            I build for the web.
+          <span className="bg-linear-to-r text-3xl sm:text-4xl from-leaf-500 to-lime-400 bg-clip-text text-transparent">
+            Front-end developer.
           </span>
         </h1>
         <p className="mt-6 max-w-2xl text-lg text-white/80">

@@ -17,7 +17,7 @@ export function ExternalLink({ href, children, variant = "primary" }: Props) {
   const styles =
     variant === "primary"
       ? "border border-white/30 px-6 py-3 font-medium transition hover:border-lime-400 hover:text-lime-400"
-      : "bg-night-900 border border-white/30 text-white hover:border-lime-400 hover:text-lime-400";
+      : " border border-white/30 text-white hover:border-lime-400 hover:text-lime-400";
   return (
     <a
       href={href}
