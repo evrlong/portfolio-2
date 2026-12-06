@@ -47,7 +47,7 @@ export function HomePage() {
         <div className="mt-8 flex flex-wrap gap-3">
           <a
             href="#projects"
-            className="bg-forest-600 px-6 py-3 font-medium transition hover:bg-leaf-500"
+            className="border border-white/30 px-6 py-3 font-medium transition hover:border-lime-400 hover:text-lime-400"
           >
             See my projects
           </a>
