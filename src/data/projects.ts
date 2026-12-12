@@ -176,9 +176,9 @@ export const projects: Project[] = [
     course: "CSS Frameworks",
     title: "SOME Social",
     teaser:
-      "A social media client styled with Tailwind CSS. Users can register, log in, read the feed, search posts and view profiles.",
+      "Static social media pages styled with Tailwind CSS: a sign-up page, a feed and a profile, built mobile first for all screens.",
     description:
-      "A responsive social media front end for the Noroff Social API, built to learn Tailwind CSS in the CSS Frameworks course.",
+      "A responsive social media layout with a sign-up page, a feed and a profile page, built to learn Tailwind CSS in the CSS Frameworks course",
     image: "/images/some-social.webp",
     imageAlt: "SOME Social feed page with post cards, avatars and a search bar",
     caption:
@@ -186,19 +186,7 @@ export const projects: Project[] = [
     liveUrl: "https://evrlong-cssframe.netlify.app/",
     repoUrl: "https://github.com/evrlong/Year2-CSS",
     readmeUrl: "https://github.com/evrlong/Year2-CSS#readme",
-    tech: [
-      "HTML",
-      "JavaScript (ES modules)",
-      "Tailwind CSS 3",
-      "Noroff Social API",
-      "Prettier",
-    ],
-    improvement: {
-      description:
-        'The active item in the main navigation is now underlined: "Profile" on the profile page, "Feed" on the feed, and "Log In" on the home/login page.',
-      commitUrl:
-        "https://github.com/evrlong/Year2-CSS/commit/55dad79ea6c839709adae5929674f22b71b3573d",
-    },
+    tech: ["HTML", "Tailwind CSS 3", "JavaScript"],
     sections: [
       {
         heading: "The brief",
@@ -210,31 +198,28 @@ export const projects: Project[] = [
       {
         heading: "What I built",
         paragraphs: [
-          "SOME Social connects to the Noroff Social API and has pages for login, registration, the feed and user profiles.",
+          "SOME Social is a set of static pages for a social media site: a sign-up page, a feed and a profile page. The content is example content, since the focus was on layout and styling.",
         ],
         list: [
-          "Register and log in, with form validation",
-          "Feed of posts from all users, with a load more button",
-          "Search posts with a debounced search field",
-          "Profile page with the user's details and their posts",
-          "Shared navigation bar loaded on every page",
+          "Sign-up form with required fields and password rules",
+          "Feed with post cards, a create post button, sort buttons and a search field",
+          "Profile page with the user's details, followers and activity",
+          "Navigation that shows which page you are on",
+          "Hamburger menu on small screens",
           "Responsive layout from mobile to desktop",
         ],
       },
       {
         heading: "How it works",
         paragraphs: [
-          "The JavaScript is split into folders for API calls, authentication, page logic and DOM helpers. Each page loads only the module it needs. The search waits until the user stops typing before it filters, so the page does not re-render on every key press.",
-          "All styling is done with Tailwind utility classes, compiled with the Tailwind CLI into one minified stylesheet.",
+          "Each page is plain HTML styled only with Tailwind utility classes. The only JavaScript is a small script that opens and closes the mobile menu.",
         ],
       },
       {
         heading: "What I've learned",
         paragraphs: [],
         list: [
-          "Styling fast and consistently with Tailwind's utility classes",
-          "Building mobile-first layouts that scale up to desktop",
-          "Splitting JavaScript into small modules, and debouncing search input",
+          "Keeping a consistent look across pages by reusing the same Tailwind classes",
         ],
       },
     ],
