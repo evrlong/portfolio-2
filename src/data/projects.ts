@@ -21,6 +21,10 @@ export type Project = {
   readmeUrl: string;
   tech: string[];
   sections: Section[];
+  improvement?: {
+    description: string;
+    commitUrl: string;
+  };
 };
 
 export const projects: Project[] = [
@@ -49,6 +53,12 @@ export const projects: Project[] = [
       "Zustand",
       "Tailwind CSS 4",
     ],
+    improvement: {
+      description:
+        "Removed the underline from the total sum to improve its appearance. Next.js was also blocking images from plus.unsplash.com, because only static.noroff.dev was permitted. Both plus.unsplash.com and images.unsplash.com are now added to images.remotePatterns in next.config.ts.",
+      commitUrl:
+        "https://github.com/NoroffFEU/jsfw-2025-v1-erik-js-frameworks-ca/commit/df1cab505843dbbf31aa480b802a591cc74448cd",
+    },
     sections: [
       {
         heading: "The brief",
@@ -115,6 +125,12 @@ export const projects: Project[] = [
       "Prettier",
       "Husky",
     ],
+    improvement: {
+      description:
+        "Added a local placeholder image and shared error handling. The placeholder is shown when images are missing or fail to load in listing cards, listing details, the gallery, profile pictures and the listing thumbnails on a profile.",
+      commitUrl:
+        "https://github.com/evrlong/semester-project-2/commit/502421cc8d4e78fd0ffe8b256ba68ecfd5027388",
+    },
     sections: [
       {
         heading: "The brief",
@@ -177,6 +193,12 @@ export const projects: Project[] = [
       "Noroff Social API",
       "Prettier",
     ],
+    improvement: {
+      description:
+        'The active item in the main navigation is now underlined: "Profile" on the profile page, "Feed" on the feed, and "Log In" on the home/login page.',
+      commitUrl:
+        "https://github.com/evrlong/Year2-CSS/commit/55dad79ea6c839709adae5929674f22b71b3573d",
+    },
     sections: [
       {
         heading: "The brief",

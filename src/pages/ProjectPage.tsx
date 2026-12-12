@@ -91,6 +91,25 @@ export function ProjectPage() {
             )}
           </section>
         ))}
+
+        {project.improvement && (
+          <section>
+            <h2 className="mb-4 font-display text-2xl font-extrabold">
+              Improvement
+            </h2>
+            <p className="leading-relaxed text-white/85">
+              {project.improvement.description}
+            </p>
+            <div className="mt-4">
+              <ExternalLink
+                href={project.improvement.commitUrl}
+                variant="secondary"
+              >
+                View the commit on GitHub
+              </ExternalLink>
+            </div>
+          </section>
+        )}
       </div>
     </article>
   );
