@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router";
 import { ExternalLink } from "../components/ExternalLink";
+import { ShareActions } from "../components/ShareActions";
 import { getProject } from "../data/projects";
 import { useDocumentTitle } from "../useDocumentTitle";
 import { NotFoundPage } from "./NotFoundPage";
@@ -31,6 +32,14 @@ export function ProjectPage() {
           <ExternalLink href={project.readmeUrl} variant="secondary">
             Read the README on GitHub
           </ExternalLink>
+        </div>
+
+        <div className="mt-4">
+          <ShareActions
+            path={`/projects/${project.slug}`}
+            title={project.title}
+            text={project.teaser}
+          />
         </div>
       </header>
 
